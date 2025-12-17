@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    environment:
+      BOT_TOKEN: ${BOT_TOKEN:-8519963617:AAGJaBo7J6EBCXc-jjG4jy4VSg_qEcDAhpI}
+      MANAGER_USER_ID: ${MANAGER_USER_ID:-1485291708}
